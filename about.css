@@ -1,0 +1,48 @@
+/* Styles for About Us Page */
+.profile-section {
+    padding: 80px 0;
+    background-color: var(--navy-primary);
+}
+
+.profile-card {
+    background: rgba(17, 34, 64, 0.6);
+    border: 1px solid rgba(212, 175, 55, 0.1);
+    border-radius: 12px;
+    padding: 40px;
+    margin-bottom: 40px;
+}
+
+.profile-header {
+    border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+.profile-header h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.profile-header h3 {
+    font-size: 1.2rem;
+    color: var(--accent-gold);
+    font-weight: 500;
+}
+
+.content-block {
+    margin-bottom: 30px;
+}
+
+.content-block h3 {
+    color: var(--text-light);
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.content-block p {
+    color: var(--text-gray);
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
